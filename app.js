@@ -14,9 +14,9 @@ const essayQ = (domain, prompt, rubric) => ({ domain, type: "essay", prompt, ans
 
 const TESTS = [
   {
-    id: "foundations", title: "Core Concepts", subtitle: "Build the foundation · mixed formats", minutes: 35, feedback: true,
-    description: "Definitions and essential decisions from all six lessons, with multiple choice, fill-in-the-blank, matching, binary, and open-ended items.",
-    introduction: "Core Concepts checks essential knowledge from all six ESB domains using multiple-choice, fill-in-the-blank, matching, binary, and open-ended items.",
+    id: "foundations", title: "Core Concepts", subtitle: "Build the foundation � mixed formats", minutes: 35, feedback: true,
+    description: "Definitions and essential decisions across the course, with multiple choice, fill-in-the-blank, matching, binary, and open-ended items.",
+    introduction: "Core Concepts checks essential knowledge from the four ESB V.2 domains using multiple-choice, fill-in-the-blank, matching, binary, and open-ended items.",
     directions: [
       "Complete all items in order. The timer begins when you select Begin assessment.",
       "Multiple-choice and binary items have one best answer.",
@@ -30,7 +30,7 @@ const TESTS = [
       q("entrepreneur", "Which is a common benefit of entrepreneurship?", ["Guaranteed income", "No personal risk", "Greater control over decisions", "Freedom from long work hours"], "Greater control over decisions", "Ownership can provide autonomy and upside, but income, hours, and outcomes are not guaranteed."),
       q("opportunity", "What turns a business idea into a credible opportunity?", ["The founder likes it", "It solves a customer problem and has evidence of demand", "No competitor has ever tried it", "It requires a large loan"], "It solves a customer problem and has evidence of demand", "An opportunity links a real need to customers who are willing and able to buy a workable solution."),
       q("opportunity", "Which action provides the strongest direct evidence of customer demand?", ["Reading a motivational article", "Interviewing target customers and testing preorders", "Choosing a logo", "Registering a domain name"], "Interviewing target customers and testing preorders", "Primary research and real buying behavior provide stronger demand evidence than branding activity."),
-      q("opportunity", "A value proposition should primarily explain:", ["The owner's résumé", "Why a customer should choose the offer", "Every item in the budget", "The legal name of the company"], "Why a customer should choose the offer", "A value proposition states the customer benefit, the problem solved, and the reason the offer is meaningfully different."),
+      q("opportunity", "A value proposition should primarily explain:", ["The owner's r�sum�", "Why a customer should choose the offer", "Every item in the budget", "The legal name of the company"], "Why a customer should choose the offer", "A value proposition states the customer benefit, the problem solved, and the reason the offer is meaningfully different."),
       q("opportunity", "Grouping customers by age, income, and education is which type of segmentation?", ["Geographic", "Behavioral", "Psychographic", "Demographic"], "Demographic", "Demographic segmentation uses measurable population traits such as age, income, occupation, or education."),
       q("startup", "What is the main purpose of a business plan?", ["To eliminate all uncertainty", "To explain the business model, market, operations, and financial needs", "To serve only as an advertisement", "To replace required licenses"], "To explain the business model, market, operations, and financial needs", "A business plan organizes how the venture will create value and often communicates the plan to lenders or investors."),
       q("startup", "What is a major disadvantage of a sole proprietorship?", ["Complex corporate reporting", "Unlimited personal liability", "Required public stock offering", "Shared control with shareholders"], "Unlimited personal liability", "The owner and business are generally the same legal entity, so personal assets can be exposed to business obligations."),
@@ -43,8 +43,8 @@ const TESTS = [
       q("marketing", "Which list contains the traditional four Ps of marketing?", ["Product, price, place, promotion", "People, patent, profit, payroll", "Plan, process, purpose, payment", "Product, personnel, purchasing, profit"], "Product, price, place, promotion", "The marketing mix aligns the offer, price, distribution channel, and communication."),
       q("marketing", "Why is retaining a good existing customer often valuable?", ["Retention always costs more than acquisition", "Repeat customers can create recurring revenue and referrals", "Existing customers never need service", "Retention removes all competition"], "Repeat customers can create recurring revenue and referrals", "Strong retention can raise lifetime value and reduce the continual cost of replacing lost customers."),
       q("finance", "Which financial statement reports revenue and expenses over a period?", ["Balance sheet", "Income statement", "Cash receipt", "Purchase order"], "Income statement", "The income statement measures performance over time by subtracting expenses from revenue to reach profit or loss."),
-      q("finance", "Which equation underlies a balance sheet?", ["Revenue − expenses = cash", "Assets = liabilities + owner's equity", "Price × tax = equity", "Sales + inventory = debt"], "Assets = liabilities + owner's equity", "The balance sheet must remain in balance: resources are financed by creditor claims and owner claims."),
-      q("finance", "A product sells for $50 and has a variable cost of $30. What is its contribution margin per unit?", ["$20", "$30", "$50", "$80"], "$20", "Contribution margin per unit equals selling price minus variable cost: $50 − $30 = $20."),
+      q("finance", "Which equation underlies a balance sheet?", ["Revenue - expenses = cash", "Assets = liabilities + owner's equity", "Price x tax = equity", "Sales + inventory = debt"], "Assets = liabilities + owner's equity", "The balance sheet must remain in balance: resources are financed by creditor claims and owner claims."),
+      q("finance", "A product sells for $50 and has a variable cost of $30. What is its contribution margin per unit?", ["$20", "$30", "$50", "$80"], "$20", "Contribution margin per unit equals selling price minus variable cost: $50 - $30 = $20."),
       fillQ("finance", "Fill in the blank: Selling price minus variable cost per unit equals the ________ per unit.", ["contribution margin", "unit contribution margin"], "Contribution margin per unit is the amount each sale contributes toward fixed costs and profit."),
       matchingQ("startup", "Match each business term with its correct definition.", [
         ["Value proposition", "The reason a target customer should choose the offer"],
@@ -52,8 +52,8 @@ const TESTS = [
         ["SOP", "A documented repeatable method for completing a task"],
         ["Equity financing", "Capital exchanged for an ownership interest"]
       ], "A value proposition explains customer benefit; a target market defines the intended buyers; an SOP documents a process; and equity financing exchanges capital for ownership."),
-      { ...q("opportunity", "Binary item — True or False: In a SWOT analysis, strengths and weaknesses are internal factors.", ["True", "False"], "True", "Strengths and weaknesses are internal. Opportunities and threats are external."), type: "binary" },
-      essayQ("opportunity", "A neighborhood café has loyal customers and skilled employees, but weak cash reserves. A new office complex is opening nearby while a national competitor is entering the area. Write a short recommendation that uses at least one strength, weakness, opportunity, and threat.", "Self-review rubric: identify all four SWOT factors accurately, recommend a specific action, explain how a strength can pursue the opportunity, and address the weakness or threat with a practical safeguard.")
+      { ...q("opportunity", "Binary item - True or False: In a SWOT analysis, strengths and weaknesses are internal factors.", ["True", "False"], "True", "Strengths and weaknesses are internal. Opportunities and threats are external."), type: "binary" },
+      essayQ("opportunity", "A neighborhood caf� has loyal customers and skilled employees, but weak cash reserves. A new office complex is opening nearby while a national competitor is entering the area. Write a short recommendation that uses at least one strength, weakness, opportunity, and threat.", "Self-review rubric: identify all four SWOT factors accurately, recommend a specific action, explain how a strength can pursue the opportunity, and address the weakness or threat with a practical safeguard.")
     ]
   },
   {
@@ -77,8 +77,8 @@ const TESTS = [
       q("marketing", "A salesperson asks questions, listens, and recommends only the plan that fits the customer's needs. This is:", ["Consultative selling", "Mass production", "Price skimming", "Tax planning"], "Consultative selling", "Consultative selling diagnoses the customer's needs and connects them to an appropriate solution."),
       q("marketing", "A brand wants to be known as the fastest same-day repair service. This desired place in the customer's mind is its:", ["Depreciation", "Positioning", "Payroll", "Legal structure"], "Positioning", "Positioning defines how a target customer should perceive the offer relative to alternatives."),
       q("marketing", "Which response demonstrates active listening to an unhappy customer?", ["Interrupt with a defense", "Restate the concern and confirm the desired resolution", "Change the subject", "Promise an impossible result"], "Restate the concern and confirm the desired resolution", "Paraphrasing and confirming show understanding before proposing a fair solution."),
-      q("finance", "A product costs $24 to make. Competitors charge $45–$50 and customers value premium support. Which pricing approach is strongest?", ["Automatically charge $24", "Consider cost, customer value, competitors, and profit goals", "Always choose the lowest price", "Ignore willingness to pay"], "Consider cost, customer value, competitors, and profit goals", "Pricing should cover costs while reflecting perceived value, market conditions, positioning, and required margin."),
-      q("finance", "A business has revenue of $120,000 and cost of goods sold of $72,000. What is gross profit?", ["$48,000", "$72,000", "$120,000", "$192,000"], "$48,000", "Gross profit equals revenue minus cost of goods sold: $120,000 − $72,000 = $48,000."),
+      q("finance", "A product costs $24 to make. Competitors charge $45-$50 and customers value premium support. Which pricing approach is strongest?", ["Automatically charge $24", "Consider cost, customer value, competitors, and profit goals", "Always choose the lowest price", "Ignore willingness to pay"], "Consider cost, customer value, competitors, and profit goals", "Pricing should cover costs while reflecting perceived value, market conditions, positioning, and required margin."),
+      q("finance", "A business has revenue of $120,000 and cost of goods sold of $72,000. What is gross profit?", ["$48,000", "$72,000", "$120,000", "$192,000"], "$48,000", "Gross profit equals revenue minus cost of goods sold: $120,000 - $72,000 = $48,000."),
       q("finance", "Which action most directly helps build a stronger business credit profile?", ["Pay obligations late", "Borrow without tracking balances", "Pay bills on time and keep credit use manageable", "Mix every personal and business transaction"], "Pay bills on time and keep credit use manageable", "Payment history, responsible utilization, accurate records, and separated finances support creditworthiness." )
     ]
   },
@@ -100,12 +100,12 @@ const TESTS = [
       q("operations", "A critical supplier has frequent delays. What is the strongest first response?", ["Ignore the delays", "Measure performance, discuss corrective action, and qualify a backup source", "Double customer promises", "Stop tracking inventory"], "Measure performance, discuss corrective action, and qualify a backup source", "Supplier metrics, corrective plans, safety stock where appropriate, and alternate sources reduce disruption risk."),
       q("operations", "Which milestone is most useful for managing growth?", ["Become successful someday", "Reach 500 active subscribers with monthly churn below 4% by June 30", "Work harder", "Improve everything"], "Reach 500 active subscribers with monthly churn below 4% by June 30", "A useful milestone is specific, measurable, time-bound, and connected to business performance."),
       q("operations", "Why should a growing owner delegate routine decisions with clear authority limits?", ["To remove accountability", "To free capacity while keeping decisions controlled", "To prevent staff development", "To eliminate communication"], "To free capacity while keeping decisions controlled", "Defined delegation allows faster work and employee development while preserving escalation and accountability."),
-      q("marketing", "A campaign creates 1,000 leads, 200 sales conversations, and 50 purchases. What percentage of sales conversations convert to purchases?", ["5%", "20%", "25%", "50%"], "25%", "Conversion from conversation to purchase is 50 ÷ 200 = 25%."),
+      q("marketing", "A campaign creates 1,000 leads, 200 sales conversations, and 50 purchases. What percentage of sales conversations convert to purchases?", ["5%", "20%", "25%", "50%"], "25%", "Conversion from conversation to purchase is 50 � 200 = 25%."),
       q("marketing", "Which metric best helps compare the long-term value of customer retention with acquisition cost?", ["Customer lifetime value", "Office square footage", "Number of suppliers", "Accounts payable days only"], "Customer lifetime value", "Customer lifetime value estimates the contribution a relationship produces over time and can be compared with acquisition cost."),
       q("marketing", "A temporary discount code promoted through social media changes which elements of the marketing mix most directly?", ["Price and promotion", "Product and payroll", "Place and patent", "People and tax"], "Price and promotion", "The discount changes price, while social media communicates the offer through promotion."),
-      q("finance", "A business has assets of $90,000 and liabilities of $35,000. What is owner's equity?", ["$35,000", "$55,000", "$90,000", "$125,000"], "$55,000", "Using Assets = Liabilities + Equity, equity is $90,000 − $35,000 = $55,000."),
-      q("finance", "A company reports revenue of $80,000, cost of goods sold of $32,000, and operating expenses of $38,000. Ignoring tax and interest, what is operating profit?", ["$10,000", "$42,000", "$48,000", "$70,000"], "$10,000", "Revenue minus cost of goods sold minus operating expenses is 80,000 − 32,000 − 38,000 = 10,000."),
-      q("finance", "Monthly fixed costs are $12,000. A service sells for $200 and has variable cost of $80. How many sales are needed to break even?", ["60", "100", "150", "200"], "100", "Contribution margin is $120 per sale. Break-even units = 12,000 ÷ 120 = 100.")
+      q("finance", "A business has assets of $90,000 and liabilities of $35,000. What is owner's equity?", ["$35,000", "$55,000", "$90,000", "$125,000"], "$55,000", "Using Assets = Liabilities + Equity, equity is $90,000 - $35,000 = $55,000."),
+      q("finance", "A company reports revenue of $80,000, cost of goods sold of $32,000, and operating expenses of $38,000. Ignoring tax and interest, what is operating profit?", ["$10,000", "$42,000", "$48,000", "$70,000"], "$10,000", "Revenue minus cost of goods sold minus operating expenses is 80,000 - 32,000 - 38,000 = 10,000."),
+      q("finance", "Monthly fixed costs are $12,000. A service sells for $200 and has variable cost of $80. How many sales are needed to break even?", ["60", "100", "150", "200"], "100", "Contribution margin is $120 per sale. Break-even units = 12,000 � 120 = 100.")
     ]
   },
   {
@@ -130,8 +130,8 @@ const TESTS = [
       q("startup", "In reward-based crowdfunding, contributors most commonly receive:", ["Guaranteed voting shares", "A product, perk, or recognition rather than ownership", "Automatic loan interest", "Control of the board"], "A product, perk, or recognition rather than ownership", "Reward crowdfunding generally exchanges contributions for non-equity rewards; securities rules apply to equity crowdfunding."),
       q("startup", "A manager must choose between a cheaper unsafe material and a safer compliant material. Which stakeholders are most directly affected?", ["Only the owner", "Customers, employees, owners, and the wider community", "Only competitors", "No stakeholders"], "Customers, employees, owners, and the wider community", "Ethical analysis considers the foreseeable effects on all relevant stakeholder groups."),
       q("startup", "An owner plans to transfer the business gradually to a trained family member. This is what type of exit?", ["Succession", "Liquidation by accident", "Market segmentation", "Debt refinancing"], "Succession", "Succession transfers leadership and ownership to a prepared next owner, often over time."),
-      q("finance", "A startup needs $75,000. The owner contributes $20,000 and an investor contributes $25,000. How much additional financing is required?", ["$20,000", "$25,000", "$30,000", "$50,000"], "$30,000", "Remaining need is $75,000 − $20,000 − $25,000 = $30,000."),
-      q("finance", "Fixed monthly costs are $9,000 and contribution margin is $45 per sale. What is break-even volume?", ["45 sales", "90 sales", "200 sales", "405 sales"], "200 sales", "Break-even units equal fixed costs divided by contribution margin: 9,000 ÷ 45 = 200.")
+      q("finance", "A startup needs $75,000. The owner contributes $20,000 and an investor contributes $25,000. How much additional financing is required?", ["$20,000", "$25,000", "$30,000", "$50,000"], "$30,000", "Remaining need is $75,000 - $20,000 - $25,000 = $30,000."),
+      q("finance", "Fixed monthly costs are $9,000 and contribution margin is $45 per sale. What is break-even volume?", ["45 sales", "90 sales", "200 sales", "405 sales"], "200 sales", "Break-even units equal fixed costs divided by contribution margin: 9,000 � 45 = 200.")
     ]
   },
   {
@@ -150,13 +150,13 @@ const TESTS = [
       q("operations", "Which is the strongest key performance indicator for order accuracy?", ["Orders shipped without error divided by total orders", "Number of desks", "Total website words", "Age of the company"], "Orders shipped without error divided by total orders", "The rate directly measures the quality outcome the operation wants to manage."),
       q("marketing", "A specialized business sells complex industrial equipment to a small group of buyers. Which channel is most suitable?", ["Targeted direct selling", "Untargeted mass advertising only", "No communication", "Consumer coupons in every household"], "Targeted direct selling", "A focused, consultative sales process fits high-value, complex purchases with identifiable decision makers."),
       q("marketing", "In the four Ps, an online store and a retail shop are decisions about:", ["Place", "Promotion", "Product warranty", "Payroll"], "Place", "Place covers distribution channels and how the offering reaches the customer."),
-      q("marketing", "A campaign costs $6,000 and gains 120 new customers. What is customer acquisition cost?", ["$5", "$50", "$120", "$720"], "$50", "Customer acquisition cost is $6,000 ÷ 120 = $50 per new customer."),
-      q("marketing", "A service begins the month with 800 customers and loses 32, with no adjustment for new customers. What is monthly churn?", ["2%", "4%", "8%", "25%"], "4%", "Churn is customers lost divided by starting customers: 32 ÷ 800 = 4%."),
-      q("marketing", "A prospect says, “Your solution costs more than the alternative.” What should a salesperson do first?", ["Argue immediately", "Clarify the concern and connect relevant value to the buyer's needs", "Offer an unauthorized discount", "End the conversation"], "Clarify the concern and connect relevant value to the buyer's needs", "Good objection handling begins with understanding, then responds with relevant evidence rather than pressure."),
+      q("marketing", "A campaign costs $6,000 and gains 120 new customers. What is customer acquisition cost?", ["$5", "$50", "$120", "$720"], "$50", "Customer acquisition cost is $6,000 � 120 = $50 per new customer."),
+      q("marketing", "A service begins the month with 800 customers and loses 32, with no adjustment for new customers. What is monthly churn?", ["2%", "4%", "8%", "25%"], "4%", "Churn is customers lost divided by starting customers: 32 � 800 = 4%."),
+      q("marketing", "A prospect says, "Your solution costs more than the alternative." What should a salesperson do first?", ["Argue immediately", "Clarify the concern and connect relevant value to the buyer's needs", "Offer an unauthorized discount", "End the conversation"], "Clarify the concern and connect relevant value to the buyer's needs", "Good objection handling begins with understanding, then responds with relevant evidence rather than pressure."),
       q("marketing", "Which follow-up most supports customer retention after a purchase?", ["Disappear after payment", "Confirm implementation, resolve issues, and check outcomes", "Send unrelated promotions every hour", "Avoid measuring satisfaction"], "Confirm implementation, resolve issues, and check outcomes", "Post-purchase support helps customers realize value and gives the business a chance to correct problems."),
       q("finance", "A profitable business can still run out of cash when:", ["Customers pay slowly while bills are due now", "Every sale is paid immediately and costs are lower", "It has no obligations", "Cash timing never matters"], "Customers pay slowly while bills are due now", "Profit is an accounting result; cash shortages arise when receipts and payments occur at different times."),
       q("finance", "Accounts receivable represents:", ["Amounts customers owe the business", "Amounts the business owes suppliers", "Cash already deposited", "Owner withdrawals"], "Amounts customers owe the business", "Accounts receivable is an asset created by credit sales that have not yet been collected."),
-      q("finance", "A product costs $36 and sells for $60. What is gross profit per unit?", ["$18", "$24", "$36", "$96"], "$24", "Gross profit per unit is selling price minus product cost: $60 − $36 = $24."),
+      q("finance", "A product costs $36 and sells for $60. What is gross profit per unit?", ["$18", "$24", "$36", "$96"], "$24", "Gross profit per unit is selling price minus product cost: $60 - $36 = $24."),
       q("finance", "Which action most directly improves short-term liquidity?", ["Collect overdue receivables faster", "Buy unnecessary long-term equipment with cash", "Extend every customer deadline", "Ignore the cash forecast"], "Collect overdue receivables faster", "Faster collection converts receivables into cash that can meet near-term obligations." )
     ]
   },
@@ -167,7 +167,7 @@ const TESTS = [
       q("entrepreneur", "Which founder is best prepared to manage entrepreneurial uncertainty?", ["One who assumes the forecast cannot change", "One who builds reserves, tests assumptions, and plans contingencies", "One who spends all cash before launch", "One who refuses to track results"], "One who builds reserves, tests assumptions, and plans contingencies", "Preparation reduces exposure while preserving the ability to act when conditions change."),
       q("entrepreneur", "A person wants proven procedures and brand recognition but accepts fees and operating restrictions. Which path fits best?", ["Franchise ownership", "Inventing a new industry", "Unlicensed operation", "Passive employment"], "Franchise ownership", "The tradeoff in franchising is established support and identity in exchange for cost and reduced independence."),
       q("entrepreneur", "Which outcome is most clearly a potential reward of business ownership?", ["Guaranteed market share", "The ability to build equity in an asset", "Freedom from responsibility", "Elimination of competition"], "The ability to build equity in an asset", "A successful owner may build an asset with sale or income value, but no result is guaranteed."),
-      q("opportunity", "A survey question asks, “You would definitely buy our amazing product, wouldn't you?” What is wrong with it?", ["It is a leading question", "It is secondary research", "It measures actual purchase behavior", "It has no words"], "It is a leading question", "The wording pushes respondents toward a favorable answer and can bias the findings."),
+      q("opportunity", "A survey question asks, "You would definitely buy our amazing product, wouldn't you?" What is wrong with it?", ["It is a leading question", "It is secondary research", "It measures actual purchase behavior", "It has no words"], "It is a leading question", "The wording pushes respondents toward a favorable answer and can bias the findings."),
       q("opportunity", "Which customer segment is most actionable?", ["Everyone everywhere", "Urban cyclists who commute at least three days weekly and need secure storage", "People who like good products", "All adults with no shared need"], "Urban cyclists who commute at least three days weekly and need secure storage", "An actionable segment is specific, reachable, and connected to a defined need."),
       q("opportunity", "A strength in SWOT should be:", ["An internal capability that helps the business compete", "An external law", "A competitor's new product", "A change in inflation"], "An internal capability that helps the business compete", "Strengths are favorable internal factors such as expertise, reputation, assets, or efficient processes."),
       q("startup", "Which section of a business plan explains how customers will be reached and persuaded?", ["Marketing and sales plan", "Employee tax receipt", "Trademark certificate only", "Exit invoice"], "Marketing and sales plan", "This section connects the target market, positioning, channels, pricing, promotion, and sales process."),
@@ -179,10 +179,10 @@ const TESTS = [
       q("operations", "Which result most strongly suggests a process needs improvement?", ["Defect rate rises from 2% to 8%", "Employees follow the current checklist", "Customer requirements are met", "Cycle time falls with quality stable"], "Defect rate rises from 2% to 8%", "A rising defect rate is a measurable deterioration in quality that warrants root-cause analysis."),
       q("operations", "A business depends on a component with a 30-day lead time. Why hold safety stock?", ["To eliminate all storage cost", "To absorb reasonable demand or delivery variability", "To avoid forecasting", "To make records inaccurate"], "To absorb reasonable demand or delivery variability", "Safety stock buffers uncertainty, although its benefit must be balanced against carrying cost."),
       q("marketing", "Which promotional message is most likely to be effective?", ["A specific benefit matched to the target customer's problem", "A list of unrelated claims for everyone", "A message with no call to action", "A claim the company cannot support"], "A specific benefit matched to the target customer's problem", "Focused messages are more relevant and persuasive when they connect a credible benefit to a defined need."),
-      q("marketing", "A website receives 2,400 qualified visits and 96 purchases. What is the purchase conversion rate?", ["2%", "4%", "24%", "40%"], "4%", "Conversion rate is 96 ÷ 2,400 = 0.04, or 4%."),
+      q("marketing", "A website receives 2,400 qualified visits and 96 purchases. What is the purchase conversion rate?", ["2%", "4%", "24%", "40%"], "4%", "Conversion rate is 96 � 2,400 = 0.04, or 4%."),
       q("marketing", "Which customer complaint response best protects long-term trust?", ["Acknowledge the issue, investigate, communicate honestly, and provide a fair remedy", "Delete every complaint", "Blame the customer immediately", "Promise results outside company control"], "Acknowledge the issue, investigate, communicate honestly, and provide a fair remedy", "Responsive, truthful problem solving can restore trust while giving the business information to prevent recurrence."),
-      q("finance", "Opening cash is $12,000. Expected receipts are $28,000 and expected payments are $35,000. What is projected ending cash?", ["$5,000", "$7,000", "$23,000", "$75,000"], "$5,000", "Ending cash is opening cash plus receipts minus payments: 12,000 + 28,000 − 35,000 = 5,000."),
-      q("finance", "A business has current assets of $50,000 and current liabilities of $30,000. Its working capital is:", ["$20,000", "$30,000", "$50,000", "$80,000"], "$20,000", "Working capital equals current assets minus current liabilities: $50,000 − $30,000 = $20,000."),
+      q("finance", "Opening cash is $12,000. Expected receipts are $28,000 and expected payments are $35,000. What is projected ending cash?", ["$5,000", "$7,000", "$23,000", "$75,000"], "$5,000", "Ending cash is opening cash plus receipts minus payments: 12,000 + 28,000 - 35,000 = 5,000."),
+      q("finance", "A business has current assets of $50,000 and current liabilities of $30,000. Its working capital is:", ["$20,000", "$30,000", "$50,000", "$80,000"], "$20,000", "Working capital equals current assets minus current liabilities: $50,000 - $30,000 = $20,000."),
       q("finance", "A service sells for $150, variable cost is $60, and fixed costs are $18,000. What revenue is earned at break-even?", ["$18,000", "$27,000", "$30,000", "$45,000"], "$30,000", "Contribution margin is $90, so break-even volume is 200 services. At $150 each, break-even revenue is $30,000.")
     ]
   }
@@ -237,7 +237,7 @@ const FLASHCARDS = [
   ["operations", "Personnel records", "Secure documentation of hiring, pay, performance, training, benefits, and required employment information."],
   ["operations", "Tax compliance", "Registering, collecting, reporting, filing, and paying required taxes accurately and on time."],
   ["operations", "Growth milestone", "A specific, measurable, time-bound target used to track progress toward expansion."],
-  ["marketing", "Four Ps", "Product, price, place, and promotion — the coordinated marketing mix."],
+  ["marketing", "Four Ps", "Product, price, place, and promotion - the coordinated marketing mix."],
   ["marketing", "Positioning", "The distinctive place a brand or offer aims to occupy in the target customer's mind."],
   ["marketing", "Consultative selling", "Discovering needs through questions and listening, then recommending a suitable solution."],
   ["marketing", "Customer acquisition cost", "Total sales and marketing cost to gain new customers divided by customers acquired."],
@@ -271,7 +271,7 @@ function makeVocabTest(id, title, subtitle, offset) {
     questions: cards.map((card, i) => {
       const [domain, term, definition] = card;
       const choices = [term, cards[(i + 5) % cards.length][1], cards[(i + 11) % cards.length][1], cards[(i + 17) % cards.length][1]];
-      return q(domain, `Which vocabulary term best matches this definition: “${definition}”`, choices, term, `${term}: ${definition}`);
+      return q(domain, `Which vocabulary term best matches this definition: "${definition}"`, choices, term, `${term}: ${definition}`);
     })
   };
 }
@@ -305,7 +305,7 @@ const EXTRA_PRACTICE_TESTS = [
       q("marketing", "A reliable customer reports a service failure. Which response best supports retention?", ["Acknowledge it, correct it fairly, and follow up", "Blame the customer", "Delete the complaint", "Avoid future contact"], "Acknowledge it, correct it fairly, and follow up", "Service recovery can restore trust when the business responds honestly and resolves the problem."),
       q("marketing", "During a sales conversation, what should happen before recommending a solution?", ["Ask questions and confirm the customer's need", "Quote the highest price immediately", "Criticize competitors", "Promise every possible result"], "Ask questions and confirm the customer's need", "Consultative selling starts with discovery and active listening."),
       q("finance", "A product costs $28 per unit, sells for $45, and customers see no meaningful difference from competitors charging $39. What needs the closest review?", ["Price, customer value, and competitive positioning", "Only the company name", "Only fixed assets", "The employee dress code"], "Price, customer value, and competitive positioning", "Price must reflect cost, perceived value, positioning, demand, and competitive alternatives."),
-      q("finance", "Monthly fixed costs are $14,000. Price is $90 and variable cost is $40. What is break-even volume?", ["140 units", "200 units", "280 units", "350 units"], "280 units", "Contribution margin is $50; 14,000 ÷ 50 = 280 units."),
+      q("finance", "Monthly fixed costs are $14,000. Price is $90 and variable cost is $40. What is break-even volume?", ["140 units", "200 units", "280 units", "350 units"], "280 units", "Contribution margin is $50; 14,000 � 50 = 280 units."),
       q("finance", "A profitable company cannot pay payroll because customers have not yet paid invoices. Which problem is this?", ["Cash-flow timing", "Trademark dilution", "Market segmentation", "Product positioning"], "Cash-flow timing", "Profit does not guarantee available cash when receipts arrive after obligations are due.")
     ]
   },
@@ -329,9 +329,9 @@ const EXTRA_PRACTICE_TESTS = [
       q("operations", "Which is the strongest growth milestone?", ["Reach $25,000 monthly recurring revenue by December with churn below 5%", "Grow someday", "Become popular", "Try more activities"], "Reach $25,000 monthly recurring revenue by December with churn below 5%", "A useful milestone is specific, measurable, time-bound, and tied to business health."),
       q("marketing", "A company begins selling through independent retailers. Which marketing-mix element changed most directly?", ["Place", "Promotion", "Product name", "Payroll"], "Place", "Place covers distribution and the channels used to reach customers."),
       q("marketing", "A salesperson recommends a less expensive plan because it better fits the buyer's needs. What approach is this?", ["Consultative selling", "Predatory pricing", "Mass production", "Tax planning"], "Consultative selling", "Consultative selling prioritizes a suitable solution and long-term customer value."),
-      q("marketing", "Sales and marketing cost $8,400 and generate 140 new customers. What is acquisition cost per customer?", ["$40", "$60", "$84", "$140"], "$60", "Customer acquisition cost is 8,400 ÷ 140 = $60."),
-      q("finance", "Assets are $140,000 and liabilities are $65,000. What is owner's equity?", ["$65,000", "$75,000", "$140,000", "$205,000"], "$75,000", "Equity equals assets minus liabilities: 140,000 − 65,000 = 75,000."),
-      q("finance", "Revenue is $210,000, cost of goods sold is $115,000, and operating expenses are $72,000. What is operating profit before interest and tax?", ["$23,000", "$72,000", "$95,000", "$138,000"], "$23,000", "210,000 − 115,000 − 72,000 = 23,000."),
+      q("marketing", "Sales and marketing cost $8,400 and generate 140 new customers. What is acquisition cost per customer?", ["$40", "$60", "$84", "$140"], "$60", "Customer acquisition cost is 8,400 � 140 = $60."),
+      q("finance", "Assets are $140,000 and liabilities are $65,000. What is owner's equity?", ["$65,000", "$75,000", "$140,000", "$205,000"], "$75,000", "Equity equals assets minus liabilities: 140,000 - 65,000 = 75,000."),
+      q("finance", "Revenue is $210,000, cost of goods sold is $115,000, and operating expenses are $72,000. What is operating profit before interest and tax?", ["$23,000", "$72,000", "$95,000", "$138,000"], "$23,000", "210,000 - 115,000 - 72,000 = 23,000."),
       q("finance", "Which behavior best supports a strong credit rating?", ["Pay on time, control balances, and keep accurate records", "Miss due dates regularly", "Maximize every credit line", "Mix undocumented personal and business debt"], "Pay on time, control balances, and keep accurate records", "Reliable payment history and responsible borrowing demonstrate creditworthiness.")
     ]
   }
@@ -340,34 +340,35 @@ const EXTRA_PRACTICE_TESTS = [
 TESTS.push(...VOCAB_TESTS, ...EXTRA_PRACTICE_TESTS);
 
 function buildFullLengthQuestions() {
-  const quotas = { entrepreneur: 7, opportunity: 7, startup: 8, operations: 8, marketing: 7, finance: 8 };
-  const pool = TESTS
-    .filter(test => !test.id.startsWith("vocab-") && !test.id.startsWith("full-length"))
-    .flatMap(test => test.questions);
-  const balanced = Object.entries(quotas).flatMap(([domain, count]) =>
-    shuffled(pool.filter(item => item.domain === domain)).slice(0, count)
-  );
-  return shuffled(balanced);
+  // These are classroom practice quotas, not claimed official exam weightings.
+  const quotas = { concepts: 12, marketing: 12, production: 10, finance: 11 };
+  const unique = new Map();
+  TESTS.filter(test => !test.id.startsWith("vocab-") && !test.id.startsWith("full-length"))
+    .flatMap(test => test.questions).filter(item => item.choices && !item.unscored)
+    .forEach(item => unique.set(item.prompt, item));
+  const pool = [...unique.values()];
+  return shuffled(Object.entries(quotas).flatMap(([domain,count]) =>
+    shuffled(pool.filter(item => item.domain === domain)).slice(0,count)));
 }
 
 TESTS.push({
   id: "full-length",
   title: "Full-Length Certification Simulation A",
-  subtitle: "45 questions · official exam timing",
+  subtitle: "45 questions � 50-minute practice",
   minutes: 50,
   feedback: false,
   description: "A fresh, domain-balanced 45-question set on every attempt. Answers and explanations appear only after submission.",
-  questions: buildFullLengthQuestions()
+  questions: []
 });
 
 TESTS.push({
   id: "full-length-b",
   title: "Full-Length Certification Simulation B",
-  subtitle: "45 questions · second full rehearsal",
+  subtitle: "45 questions � second full rehearsal",
   minutes: 50,
   feedback: false,
   description: "A separate randomized, domain-balanced 45-question exam. Answers and explanations appear only after submission.",
-  questions: buildFullLengthQuestions()
+  questions: []
 });
 
 const SWOT_CONCEPTS_MATH_QUESTIONS = [
@@ -421,12 +422,51 @@ const SWOT_CONCEPTS_MATH_QUESTIONS = [
 TESTS.push({
   id: "swot-concepts-math",
   title: "SWOT, Concepts & Business Math",
-  subtitle: "40 questions · 20% SWOT · 30% concepts · 50% math",
+  subtitle: "40 questions � 20% SWOT � 30% concepts � 50% math",
   minutes: 45,
   feedback: false,
-  description: "A focused certification-style exam using fresh scenarios modeled on the concepts and calculation patterns in the course practice assessments.",
+  description: "A focused certification-style exam using fresh scenarios for independent classroom review.",
   questions: SWOT_CONCEPTS_MATH_QUESTIONS
 });
+
+
+// V.2 expansion keeps existing test IDs and flashcard indices for saved progress.
+DOMAINS.splice(0, DOMAINS.length,
+  {id:"concepts",name:"Entrepreneurial and Small Business Concepts",note:"Mindset, business types, roles, life cycle, design thinking, plans, legal structures, and intellectual property."},
+  {id:"marketing",name:"Marketing and Sales",note:"Research, target markets, value, SWOT, campaigns, acquisition, retention, channels, and service."},
+  {id:"production",name:"Production and Distribution",note:"MVP, product-market fit, resources, physical and digital production, quality, safety, supply chains, and fulfillment."},
+  {id:"finance",name:"Business Financials",note:"Prices, statements, fixed and variable costs, cash flow, ROI, budgets, and funding."}
+);
+function v2Domain(item) {
+  if (["concepts","production"].includes(item.domain)) return item.domain;
+  if (item.domain === "entrepreneur") return "concepts";
+  if (item.domain === "opportunity") return /minimum viable|prototype|product.market fit/i.test(item.prompt || item[1] || "") ? "production" : "marketing";
+  if (item.domain === "startup") return /financ|funding|equity invest|working capital|startup cost|credit/i.test(item.prompt || "") ? "finance" : "concepts";
+  if (item.domain === "operations") {
+    if (/trademark|copyright|patent|trade secret|intellectual|job description|human capital|division of labor|payroll|employee document|delegat/i.test(item.prompt || "")) return "concepts";
+    if (/variable|fixed cost/i.test(item.prompt || "")) return "finance";
+    return "production";
+  }
+  return item.domain;
+}
+for (const test of TESTS) for (const item of test.questions) item.domain = v2Domain(item);
+for (const card of FLASHCARDS) card[0] = v2Domain({domain:card[0],prompt:card[1]});
+for (const week of V2_COURSE) {
+  TESTS.push({id:`v2-week-${week.week}`,title:`Week ${week.week}: ${week.title}`,subtitle:"40 questions, four daily blocks",minutes:40,feedback:true,description:"Questions 1-10 support Day 1, 11-20 Day 2, 21-30 Day 3, and 31-40 Day 4. Includes vocabulary and scenario reasoning.",questions:week.questions});
+}
+for (const domain of DOMAINS) {
+  const questions = V2_COURSE.flatMap(w => w.questions).filter((q,i,all) => q.domain === domain.id && all.findIndex(x => x.prompt === q.prompt) === i);
+  TESTS.push({id:`v2-domain-${domain.id}`,title:`V.2: ${domain.name}`,subtitle:"Focused domain review",minutes:35,feedback:true,description:domain.note,questions:questions.slice(0,40)});
+}
+const knownTerms = new Set(FLASHCARDS.map(c => c[1].toLowerCase()));
+for (const lesson of V2_COURSE.flatMap(w => w.lessons)) for (const [term,definition] of lesson.terms) {
+  if (!knownTerms.has(term.toLowerCase())) {FLASHCARDS.push([lesson.domain,term,definition]);knownTerms.add(term.toLowerCase());}
+}
+for (const test of TESTS.filter(t => t.id.startsWith("full-length"))) test.questions = buildFullLengthQuestions();
+function renderLessons() {
+  document.querySelector("#app").innerHTML = `<section class="page-head"><p class="eyebrow">U.S. ESB V.2</p><h1>Eight-week lesson library</h1><p>Study the concept, explain the worked example, and try the case before revealing the answer guidance. Objective numbers follow Pearson's V.2 outline.</p><p><a style="color:white" href="https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-esb-exam-objectives-v2.pdf" target="_blank" rel="noopener">Official V.2 objectives</a></p></section><section class="lesson-library">${V2_COURSE.map(week => `<article><h2>Week ${week.week}: ${escapeHtml(week.title)}</h2>${week.lessons.map(l => `<details class="lesson-detail"><summary>Day ${l.day}: ${escapeHtml(l.title)}</summary><p><strong>Learning target:</strong> ${escapeHtml(l.obj)}</p><p class="muted">V.2 objectives: ${escapeHtml(l.ref)}</p><h3>Vocabulary</h3><dl>${l.terms.map(([t,d])=>`<dt><strong>${escapeHtml(t)}</strong></dt><dd>${escapeHtml(d)}</dd>`).join("")}</dl><h3>Learn</h3><p>${escapeHtml(l.teach)}</p><h3>Worked example</h3><p>${escapeHtml(l.model)}</p><h3>Guided practice</h3><ol>${l.guided.map(t=>`<li>${escapeHtml(t)}</li>`).join("")}</ol><h3>Apply the case</h3><p>${escapeHtml(l.case)}</p><ol>${l.tasks.map(t=>`<li>${escapeHtml(t)}</li>`).join("")}</ol><details><summary>Review the answer guidance</summary><ol>${l.key.slice(0,5).map(t=>`<li>${escapeHtml(t)}</li>`).join("")}</ol></details><p><strong>Exit:</strong> ${escapeHtml(l.exit)}</p></details>`).join("")}<button class="button primary" data-start="v2-week-${week.week}">Practice Week ${week.week}</button></article>`).join("")}</section>`;
+  document.querySelectorAll("[data-start]").forEach(b => b.onclick=()=>startTest(b.dataset.start));
+}
 
 const STORAGE_KEY = "esb-study-lab-v1";
 let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"results":{},"mastered":[]}');
@@ -443,6 +483,7 @@ function go(view) {
   if (view === "home") renderHome();
   if (view === "tests") renderTests();
   if (view === "flashcards") renderFlashcards();
+  if (view === "lessons") renderLessons();
   location.hash = view;
   document.querySelector("main").focus();
   scrollTo({ top: 0, behavior: "smooth" });
@@ -461,7 +502,7 @@ function renderHome() {
   const readiness = results.length ? Math.round(results.reduce((s, r) => s + r.best, 0) / results.length) : 0;
   document.querySelector("#readiness-score").textContent = `${readiness}%`;
   document.querySelector("#readiness-ring").style.setProperty("--score", `${readiness * 3.6}deg`);
-  document.querySelector("#readiness-label").textContent = readiness >= 80 ? "Strong — target weak domains" : readiness > 0 ? "Keep building" : "Start your first test";
+  document.querySelector("#readiness-label").textContent = readiness >= 80 ? "Review across all four domains" : readiness > 0 ? "Keep building" : "Start your first test";
   app.querySelector("[data-action='open-tests']").onclick = () => go("tests");
   app.querySelector("[data-action='open-flashcards']").onclick = () => go("flashcards");
 }
@@ -470,7 +511,7 @@ function renderTests() {
   cloneTemplate("#tests-template");
   document.querySelector("#test-grid").innerHTML = TESTS.map((test, i) => {
     const result = saved.results[test.id];
-    return `<article class="test-card"><span class="test-number">TEST ${String(i+1).padStart(2,"0")}</span><h2>${test.title}</h2><strong>${test.subtitle}</strong><p>${test.description}</p><div class="test-meta"><span class="pill">${test.questions.length} questions</span><span class="pill">${test.minutes} min</span><span class="pill">${test.feedback ? "Guided" : "Exam mode"}</span></div><button class="button primary" data-start="${test.id}">${result ? "Retake test" : "Start test"}</button><span class="test-status">${result ? `Best score: <strong>${result.best}%</strong> · ${result.attempts} attempt${result.attempts === 1 ? "" : "s"}` : "Not attempted"}</span></article>`;
+    return `<article class="test-card"><span class="test-number">TEST ${String(i+1).padStart(2,"0")}</span><h2>${test.title}</h2><strong>${test.subtitle}</strong><p>${test.description}</p><div class="test-meta"><span class="pill">${test.questions.length} questions</span><span class="pill">${test.minutes} min</span><span class="pill">${test.feedback ? "Guided" : "Exam mode"}</span></div><button class="button primary" data-start="${test.id}">${result ? "Retake test" : "Start test"}</button><span class="test-status">${result ? `Best score: <strong>${result.best}%</strong> � ${result.attempts} attempt${result.attempts === 1 ? "" : "s"}` : "Not attempted"}</span></article>`;
   }).join("");
   document.querySelectorAll("[data-start]").forEach(b => b.onclick = () => startTest(b.dataset.start));
 }
@@ -483,7 +524,7 @@ function shuffled(items) {
 
 function startTest(id) {
   const baseTest = TESTS.find(t => t.id === id);
-  const test = id.startsWith("full-length") ? { ...baseTest, questions: buildFullLengthQuestions() } : baseTest;
+  const test = id.startsWith("full-length") ? { ...baseTest, questions: [] } : baseTest;
   activeTest = { test, index: 0, answers: [], choices: test.questions.map(item => item.choices ? shuffled(item.choices) : []), seconds: test.minutes * 60, locked: false };
   if (test.introduction) return renderTestIntro();
   beginTimedTest();
@@ -588,7 +629,7 @@ function showFeedback() {
   const item = test.questions[index];
   const good = answers[index].correct;
   if (item.unscored) {
-    document.querySelector("#feedback").innerHTML = `<div class="explanation"><strong>Response saved — review it with this rubric.</strong>${escapeHtml(item.explanation)}</div>`;
+    document.querySelector("#feedback").innerHTML = `<div class="explanation"><strong>Response saved - review it with this rubric.</strong>${escapeHtml(item.explanation)}</div>`;
   } else {
     document.querySelector("#feedback").innerHTML = `<div class="explanation"><strong>${good ? "Correct." : `Correct answer: ${escapeHtml(item.answer)}`}</strong>${escapeHtml(item.explanation)}</div>`;
   }
@@ -627,8 +668,8 @@ function renderResults(score, correct, scoredTotal) {
   const domainRows = DOMAINS.map(d => {
     const qs = test.questions.map((item, i) => ({item, i})).filter(x => x.item.domain === d.id && !x.item.unscored);
     const right = qs.filter(x => answers[x.i]?.correct).length;
-    const pct = qs.length ? Math.round(right / qs.length * 100) : 0;
-    return `<div class="domain-row"><strong>${d.name}</strong><div class="bar"><span style="width:${pct}%"></span></div><span>${pct}%</span></div>`;
+    const pct = qs.length ? Math.round(right / qs.length * 100) : null;
+    return `<div class="domain-row"><strong>${d.name}</strong><div class="bar"><span style="width:${pct ?? 0}%"></span></div><span>${pct === null ? "Not tested" : `${pct}%`}</span></div>`;
   }).join("");
   const missed = test.questions.map((item, i) => ({item, i})).filter(x => !x.item.unscored && !answers[x.i]?.correct);
   const openResponses = test.questions.map((item, i) => ({item, i})).filter(x => x.item.unscored);
@@ -667,7 +708,7 @@ function updateCard() {
   document.querySelector("#card-label").textContent = flashState.flipped ? "ANSWER" : "QUESTION";
   document.querySelector("#card-content").textContent = flashState.flipped ? definition : term;
   const mastered = saved.mastered.includes(sourceIndex);
-  document.querySelector("#mark-mastered").textContent = mastered ? "Mastered ✓" : "Mark mastered";
+  document.querySelector("#mark-mastered").textContent = mastered ? "Mastered �" : "Mark mastered";
   document.querySelector("#mastery-count").textContent = `${saved.mastered.length} / ${FLASHCARDS.length} mastered`;
   document.querySelector("#flash-progress").textContent = `Card ${flashState.index+1} of ${list.length}`;
 }
@@ -686,5 +727,7 @@ document.querySelector(".brand").onclick = e => { e.preventDefault(); go("home")
 document.addEventListener("keydown", e => {
   if (e.code === "Space" && document.querySelector("#flashcard") && !["SELECT","BUTTON"].includes(document.activeElement.tagName)) { e.preventDefault(); flipCard(); }
 });
-go(["tests","flashcards"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home");
+go(["tests","flashcards","lessons"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home");
+
+
 

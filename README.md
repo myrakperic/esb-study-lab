@@ -1,41 +1,30 @@
-# ESB Study Lab
+# ESB V.2 Study Lab
 
-An interactive study site for Entrepreneurship and Small Business certification preparation. It runs entirely in the browser and can be hosted as a static site with GitHub Pages.
+Independent U.S. Entrepreneurship and Small Business V.2 classroom review.
 
-## Features
+## V.2 coverage
 
-- 14 interactive practice tests
-- Two randomized 45-question full-length simulations with 50-minute timers
-- A 40-question focused exam containing 20% SWOT analysis, 30% course concepts, and 50% business mathematics
-- Core Concepts includes directions plus multiple-choice, fill-in-the-blank, matching, binary, and open-ended items
-- 72 interactive flashcards organized across six course domains
-- Immediate or end-of-test explanations, depending on the test mode
-- Domain-level performance summaries
-- Automatic score and flashcard-mastery saving in the browser
+The dashboard and scoring now use the four V.2 domains. The lesson library includes 32 scaffolded lessons in eight labeled weeks. New coverage includes business life cycle, design thinking, lean canvas, pitch decks, compensation, licensed materials, MVP/product-market fit, measurable quality, physical/digital/service production, direct distribution and fulfillment, ROI, and funding requirements.
 
-## Use locally
+- Eight 40-question weekly practice quizzes match the classroom packets and Kahoot imports.
+- Four focused V.2 domain reviews supplement the existing tests.
+- Full-length practice samples 45 scored multiple-choice items across all four domains (12 concepts, 12 marketing, 10 production, 11 financials). These are training quotas, not official exam percentages. The 50-minute timer is a practice setting.
+- Original flashcard positions and saved test IDs are preserved. Added vocabulary appends to the deck.
+- Practice averages are study feedback, not a validated certification prediction.
 
-Open `index.html` in a browser. No installation, build command, account, or internet connection is required.
+## Use
 
-## Publish with GitHub Pages
+Open index.html locally or use the existing GitHub Pages deployment. No build or account is needed. The v2-content.js script must load before app.js.
 
-1. Create a GitHub repository, such as `esb-study-lab`.
-2. Push the contents of this folder to the repository's `main` branch.
-3. Open **Settings → Pages** in the GitHub repository.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and the `/ (root)` folder, then save.
+## Sources
 
-The site will be available at a URL similar to:
+Primary alignment: [Pearson/Certiport ESB V.2 objectives](https://www.pearson.com/content/dam/pearson-sites/shared/documents/pdf/certiport/certiport-esb-exam-objectives-v2.pdf), reviewed December 28, 2026. These are independent learning materials and do not reproduce secure official questions or claim endorsement. The eight-week sequence is review within a broader CTE program, not a claim to replace the experience described by the certification provider.
 
-`https://YOUR-USERNAME.github.io/esb-study-lab/`
+## Privacy
 
-All asset paths are relative, so the site works from a GitHub Pages project subdirectory.
+Progress is stored only in localStorage in the user's browser. This static site has no server-side student tracking, login, or cross-device synchronization. Existing saved results remain in that browser. Do not enter private student information into public repository files.
 
-## Privacy and saved progress
+## Verification
 
-Test scores and flashcard mastery are stored with `localStorage` in each visitor's browser. The site has no server component and does not send study progress to the repository owner. Progress does not automatically transfer between browsers or devices.
-
-## Content note
-
-The study bank contains 276 original questions, twelve focused tests, two randomized 45-question full-length simulations, and 72 flashcards. It is an independent study aid based on the six domains in the GMetrix ESB International course. It does not reproduce official certification exam questions and is not an official GMetrix or Certiport product.
+Run `node tests/v2-content.test.cjs` to check all weekly question counts, answer keys, four-domain mapping, appended flashcards, and randomized simulation coverage.
 

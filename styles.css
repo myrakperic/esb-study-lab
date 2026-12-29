@@ -155,3 +155,7 @@ footer p { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 
+
+
+.lesson-library{max-width:1050px;margin:0 auto;padding:30px 24px 80px}.lesson-library article{margin-bottom:38px}.lesson-detail{background:white;border:1px solid var(--line);padding:18px;margin:12px 0;border-radius:12px}.lesson-detail summary{font-weight:750;cursor:pointer}.lesson-detail dd{margin-bottom:10px}.lesson-detail li{margin-bottom:10px}.domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.domain-row{grid-template-columns:minmax(180px,1fr) 2fr 92px}@media(max-width:620px){.domain-grid{grid-template-columns:1fr}.domain-row{grid-template-columns:1fr 92px}}
+

@@ -4,34 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive Entrepreneurship and Small Business practice tests and flashcards.">
-  <title>ESB Study Lab</title>
+  <title>ESB V.2 Study Lab</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="ESB Study Lab home">
       <span class="brand-mark">ESB</span>
-      <span><strong>Study Lab</strong><small>International course review</small></span>
+      <span><strong>Study Lab</strong><small>U.S. ESB V.2 review</small></span>
     </a>
     <nav aria-label="Primary navigation">
       <button class="nav-link active" data-view="home">Dashboard</button>
       <button class="nav-link" data-view="tests">Practice tests</button>
       <button class="nav-link" data-view="flashcards">Flashcards</button>
+      <button class="nav-link" data-view="lessons">V.2 lessons</button>
     </nav>
   </header>
 
   <main id="app" tabindex="-1"></main>
 
-  <footer>
-    <p>Independent study aid based on the six domains in your GMetrix ESB International course. It does not reproduce official exam questions.</p>
-  </footer>
+  <footer><p>Independent U.S. ESB V.2 study aid. Original classroom questions, not official exam items. Practice scores do not guarantee certification. No student progress is sent to this site owner.</p></footer>
 
   <template id="home-template">
     <section class="hero">
       <div>
         <p class="eyebrow">Your certification prep plan</p>
         <h1>Turn business concepts into exam-ready decisions.</h1>
-        <p class="lede">Fourteen practice tests, including mixed item formats in Core Concepts, two randomized full-length simulations, and a 40-question SWOT, concepts, and business-math exam, plus domain scoring and a 72-card mastery deck — all saved on this device.</p>
+        <p class="lede">Prepare across all four ESB V.2 domains with eight weeks of lessons, weekly 40-question quizzes, focused domain review, vocabulary, and randomized practice simulations. Progress stays in this browser.</p>
         <div class="hero-actions">
           <button class="button primary" data-action="open-tests">Start a practice test</button>
           <button class="button secondary" data-action="open-flashcards">Review flashcards</button>
@@ -39,11 +38,11 @@
       </div>
       <div class="readiness-card" aria-label="Study progress">
         <span class="ring" id="readiness-ring"><strong id="readiness-score">0%</strong></span>
-        <div><span class="muted">Readiness</span><strong id="readiness-label">Start your first test</strong></div>
+        <div><span class="muted">Practice average</span><strong id="readiness-label">Start your first test</strong></div>
       </div>
     </section>
     <section class="section">
-      <div class="section-heading"><div><p class="eyebrow">Course map</p><h2>Six domains to master</h2></div><p>Built from the lesson structure in your active GMetrix course.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Course map</p><h2>Four V.2 domains to master</h2></div><p>Aligned to Pearson's ESB V.2 objective outline. The simulation mix is a classroom practice design.</p></div>
       <div class="domain-grid" id="domain-grid"></div>
     </section>
     <section class="section compact">
@@ -58,7 +57,7 @@
   </template>
 
   <template id="tests-template">
-    <section class="page-head"><p class="eyebrow">Practice tests</p><h1>Choose your challenge</h1><p>Fourteen tests cover vocabulary, business decisions, calculations, mixed item formats in Core Concepts, two randomized 45-question full-course simulations, and a focused 40-question SWOT, concepts, and business-math exam.</p></section>
+    <section class="page-head"><p class="eyebrow">Practice tests</p><h1>Choose your challenge</h1><p>Eight weekly 40-question quizzes, four V.2 domain reviews, and the existing practice sets. Two randomized 45-question, 50-minute rehearsals use a training mix across all four domains, not claimed official weighting.</p></section>
     <section class="test-grid" id="test-grid"></section>
   </template>
 
@@ -70,14 +69,14 @@
       <span id="mastery-count" class="pill"></span>
     </section>
     <section class="flash-stage">
-      <button class="icon-button" id="prev-card" aria-label="Previous card">←</button>
+      <button class="icon-button" id="prev-card" aria-label="Previous card"></button>
       <button class="flashcard" id="flashcard" aria-live="polite">
         <span class="card-domain" id="card-domain"></span>
         <span class="card-label" id="card-label">QUESTION</span>
         <strong id="card-content"></strong>
         <span class="flip-hint">Click to flip</span>
       </button>
-      <button class="icon-button" id="next-card" aria-label="Next card">→</button>
+      <button class="icon-button" id="next-card" aria-label="Next card"></button>
     </section>
     <div class="flash-actions">
       <button class="button secondary" id="mark-learning">Keep learning</button>
@@ -86,7 +85,10 @@
     <p class="flash-progress" id="flash-progress"></p>
   </template>
 
-  <script src="app.js"></script>
+  <script src="v2-content.js?v=20261228"></script>
+  <script src="app.js?v=20261228"></script>
 </body>
 </html>
+
+
 
