@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
-const shuffle=app.slice(app.indexOf('function shuffled('),app.indexOf('function startTest('));
+const shuffle=app.slice(app.indexOf('function shuffled('),app.indexOf('async function startTest('));
 const code=shuffle+'\n'+fs.readFileSync(path.join(root,'v2-content.js'),'utf8')+'\n'+app.split('const STORAGE_KEY')[0]+'\nthis.data={DOMAINS,TESTS,FLASHCARDS,V2_COURSE,buildFullLengthQuestions};';
 const ctx={};vm.createContext(ctx);vm.runInContext(code,ctx);const d=ctx.data;
 assert.equal(d.DOMAINS.length,4);assert.equal(d.V2_COURSE.length,8);
@@ -12,4 +12,3 @@ for(let n=0;n<50;n++){const qs=d.buildFullLengthQuestions();assert.equal(qs.leng
 assert(d.FLASHCARDS.length>72);assert(d.FLASHCARDS.every(c=>domains.has(c[0])));
 for(const term of ['Lean canvas','Prototype','Quality criterion','Fulfillment service','ROI','Compensation'])assert(d.FLASHCARDS.some(c=>c[1]===term),term);
 console.log(JSON.stringify({domains:d.DOMAINS.length,lessons:32,weeklyQuestions:320,practiceTests:d.TESTS.length,flashcards:d.FLASHCARDS.length,simulationTrials:50}));
-

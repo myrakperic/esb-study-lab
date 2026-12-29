@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive Entrepreneurship and Small Business practice tests and flashcards.">
   <title>ESB V.2 Study Lab</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261229">
 </head>
 <body>
   <header class="topbar">
@@ -16,21 +16,23 @@
     <nav aria-label="Primary navigation">
       <button class="nav-link active" data-view="home">Dashboard</button>
       <button class="nav-link" data-view="tests">Practice tests</button>
+      <button class="nav-link" data-view="short">Short quizzes</button>
       <button class="nav-link" data-view="flashcards">Flashcards</button>
       <button class="nav-link" data-view="lessons">V.2 lessons</button>
     </nav>
+    <div id="account-controls" class="account-controls"></div>
   </header>
 
   <main id="app" tabindex="-1"></main>
 
-  <footer><p>Independent U.S. ESB V.2 study aid. Original classroom questions, not official exam items. Practice scores do not guarantee certification. No student progress is sent to this site owner.</p></footer>
+  <footer><p>Independent U.S. ESB V.2 study aid. Original classroom questions, not official exam items. Practice scores do not guarantee certification. Independent practice stays in this browser. Signed-in classroom answers and results are saved privately for the student and their class teacher.</p></footer>
 
   <template id="home-template">
     <section class="hero">
       <div>
         <p class="eyebrow">Your certification prep plan</p>
         <h1>Turn business concepts into exam-ready decisions.</h1>
-        <p class="lede">Prepare across all four ESB V.2 domains with eight weeks of lessons, weekly 40-question quizzes, focused domain review, vocabulary, and randomized practice simulations. Progress stays in this browser.</p>
+        <p class="lede">Prepare across all four ESB V.2 domains with eight weeks of lessons, weekly 40-question quizzes, focused domain review, vocabulary, and randomized practice simulations. Use independent practice, or sign in to an approved class to save your progress for your teacher.</p>
         <div class="hero-actions">
           <button class="button primary" data-action="open-tests">Start a practice test</button>
           <button class="button secondary" data-action="open-flashcards">Review flashcards</button>
@@ -69,14 +71,14 @@
       <span id="mastery-count" class="pill"></span>
     </section>
     <section class="flash-stage">
-      <button class="icon-button" id="prev-card" aria-label="Previous card"></button>
+      <button class="icon-button" id="prev-card" aria-label="Previous card">←</button>
       <button class="flashcard" id="flashcard" aria-live="polite">
         <span class="card-domain" id="card-domain"></span>
         <span class="card-label" id="card-label">QUESTION</span>
         <strong id="card-content"></strong>
         <span class="flip-hint">Click to flip</span>
       </button>
-      <button class="icon-button" id="next-card" aria-label="Next card"></button>
+      <button class="icon-button" id="next-card" aria-label="Next card">→</button>
     </section>
     <div class="flash-actions">
       <button class="button secondary" id="mark-learning">Keep learning</button>
@@ -85,10 +87,12 @@
     <p class="flash-progress" id="flash-progress"></p>
   </template>
 
+  <script src="cloud-config.js?v=20261229"></script>
   <script src="v2-content.js?v=20261228"></script>
-  <script src="app.js?v=20261228"></script>
+  <script src="app.js?v=20261229"></script>
+  <script src="short-quizzes.js?v=20261229"></script>
+  <script src="classroom.js?v=20261229"></script>
 </body>
 </html>
-
 
 

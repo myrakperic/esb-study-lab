@@ -158,4 +158,34 @@ footer p { margin: 0; }
 
 
 .lesson-library{max-width:1050px;margin:0 auto;padding:30px 24px 80px}.lesson-library article{margin-bottom:38px}.lesson-detail{background:white;border:1px solid var(--line);padding:18px;margin:12px 0;border-radius:12px}.lesson-detail summary{font-weight:750;cursor:pointer}.lesson-detail dd{margin-bottom:10px}.lesson-detail li{margin-bottom:10px}.domain-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.domain-row{grid-template-columns:minmax(180px,1fr) 2fr 92px}@media(max-width:620px){.domain-grid{grid-template-columns:1fr}.domain-row{grid-template-columns:1fr 92px}}
-
+/* Classroom accounts and progress */
+.topbar { flex-wrap:wrap; gap:1rem; }
+.account-controls,.form-actions,.classroom-toolbar,.inline-form { display:flex;flex-wrap:wrap;gap:1rem;align-items:end; }
+.account-controls { margin-left:auto;align-items:center; }
+.account-controls .text-button { color:white; }
+.classroom-panel { max-width:1200px;margin:2rem auto;padding:0 1.5rem 3rem; }
+.account-form { display:grid;gap:1rem;max-width:460px;margin:1.5rem 0; }
+.account-form label,.classroom-toolbar label,.inline-form label,.classroom-panel>label { display:grid;gap:.5rem;font-weight:650; }
+.classroom-panel input,.classroom-panel select { font:inherit;min-height:46px;padding:.7rem;border:1px solid #7a8c9b;border-radius:8px;max-width:100%;background:white;color:#142b41; }
+.account-form button { justify-self:start; }
+.form-actions,.classroom-toolbar,.inline-form { margin:1.5rem 0; }
+.cloud-message { padding:1rem;background:#e8f5ef;color:#174c39;border-radius:8px; }
+.cloud-message:empty { display:none; }
+.cloud-message.error { background:#fff0e9;color:#7f2810; }
+.classroom-columns { display:grid;grid-template-columns:1fr 1fr;gap:3rem; }
+.teacher-metrics,.classroom-domains { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:2rem 0; }
+.teacher-metrics article,.classroom-domains article,.quick-quiz-grid>div { padding:1.3rem;border:1px solid #cad7df;background:white;border-radius:12px; }
+.teacher-metrics strong { display:block;font-size:2rem;color:#174b55; }
+.teacher-metrics span { display:block;font-size:1rem; }
+.classroom-domains strong { font-size:1.5rem; }
+.classroom-domains h3 { min-height:3.5rem; }
+.classroom-domains p { font-size:.9rem; }
+.table-scroll { overflow:auto;max-width:100%;margin:1.5rem 0; }
+.progress-table { border-collapse:collapse;width:100%;font-size:1rem;text-align:left; }
+.progress-table th,.progress-table td { padding:.85rem;border-bottom:1px solid #cfdae2;vertical-align:top; }
+.progress-table th { background:#e8f0f4; }
+.progress-table small { display:block;font-size:.9rem; }
+.progress-table .text-button { padding:.4rem; }
+.quick-quiz-grid { display:grid;grid-template-columns:1fr 1fr;gap:1rem; }
+button:disabled { opacity:.6;cursor:not-allowed; }
+@media(max-width:800px){.teacher-metrics,.classroom-domains{grid-template-columns:1fr 1fr}.classroom-columns{grid-template-columns:1fr;gap:1rem}.account-controls{margin-left:0}.topbar nav{flex-wrap:wrap}.quick-quiz-grid{grid-template-columns:1fr}.classroom-panel{padding:0 1rem 2rem}.inline-form{align-items:stretch;flex-direction:column}.classroom-panel input{min-width:0}}
