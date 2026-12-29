@@ -123,7 +123,7 @@ const Classroom = (() => {
     accountBar();if(!configured){if(location.hash==='#classroom')login();return;}
     try{
       if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(window.ESB_CLOUD.url))throw Error('Invalid classroom database URL.');
-      await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';s.onload=resolve;s.onerror=()=>reject(Error('The sign-in service could not load.'));document.head.appendChild(s);});
+      await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js';s.onload=resolve;s.onerror=()=>reject(Error('The sign-in service could not load.'));document.head.appendChild(s);});
       db=window.supabase.createClient(window.ESB_CLOUD.url,window.ESB_CLOUD.publishableKey,{auth:{storage:sessionStorage,persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
       db.auth.onAuthStateChange((event)=>{if(event==='PASSWORD_RECOVERY'){recovering=true;setTimeout(resetPassword,0);}});
       const {data,error}=await db.auth.getUser();if(error&&error.name!=='AuthSessionMissingError')console.warn('Sign in again to reconnect your classroom.');
