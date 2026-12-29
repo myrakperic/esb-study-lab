@@ -5,12 +5,16 @@ The five-question quizzes work immediately in independent practice. Shared accou
 ## Connection
 
 1. Connect the Supabase app to ChatGPT, or open your own Supabase project dashboard.
-2. Use a dedicated school-approved project for this lab. Run `supabase/migrations/001_classroom.sql`, then `002_assessment_catalog.sql`, in that order, as the project owner. The first file creates private tables and checked RPCs; the second installs only public practice content.
-3. In Authentication, enable email/password and email confirmation. Set password minimum length to 12. Configure school-approved SMTP so confirmation and reset emails can reach student addresses. The built-in email service is not suitable for a whole class without checking its recipient restrictions and limits.
+2. Use a dedicated school-approved project for this lab. Run `supabase/migrations/001_classroom.sql`, then `002_assessment_catalog.sql`, then `20261229233054_esb_private_api.sql`, in that order, as the project owner. The first file creates private tables and checked RPCs; the second installs only public practice content.
+3. In Authentication, enable email/password and email confirmation. The provider minimum is six characters. Keep required character categories disabled to allow numbers-only passwords; five-digit passwords are unsupported. The web forms accept six or more characters without requiring symbols or capital letters. Configure school-approved SMTP so confirmation and reset emails can reach student addresses. The built-in email service is not suitable for a whole class without checking its recipient restrictions and limits.
 4. Set the Auth Site URL and allowed redirect URL to `https://myrakperic.github.io/esb-study-lab/`. The confirmation and password reset links return here. Test both with an authorized test account before student use.
 5. Add the teacher's exact, verified email to `public.esb_teacher_allowlist` through the database owner dashboard. Use a parameterized query when automating. Do not commit the real email or roster into this public repository. Creating an account or selecting Teacher login never grants teacher rights.
 6. Put the project's public URL and publishable key in `cloud-config.js`. These are public connection settings. Never use a `service_role`, database password, secret API key, or teacher password in this file or repository.
 7. Run the SQL access tests in `supabase/tests/classroom-access.sql` in an isolated test project with the same schema. They roll back their fixtures. Complete the two-account browser test below before enabling the public connection.
+
+## Current deployment status
+
+The dedicated SMA ESB project has the schema, assessment catalog, private RPC implementations, teacher allowlist, and GitHub Pages return address configured. Rollback access tests passed; the security advisor returned no notices. The public frontend connection remains disabled until email delivery and real Auth/browser integration checks are completed. No student accounts or progress records have been created. A shared student password has not been provisioned; anyone knowing it and a classmate's email could impersonate that classmate.
 
 ## Teacher workflow
 
@@ -24,7 +28,7 @@ Only the owner of a class can see its roster and attempt details. Student role i
 
 ## Student workflow
 
-Choose Student login, Create student account, and use a school email with a unique password. Confirm the email and sign in. Save the Student name and optional Student ID requested by the teacher, enter the class code, and wait for approval. Choose the approved class before starting a quiz or exam.
+Choose Student login, Create student account, and use a school email and a password of at least six characters. Numbers-only passwords are accepted. Confirm the email and sign in. Save the Student name and optional Student ID requested by the teacher, enter the class code, and wait for approval. Choose the approved class before starting a quiz or exam.
 
 Each week has four short quizzes, one per lesson: 5 questions and 8 minutes. The 40-question weekly quizzes, focused practice sets, and 45-question simulations remain available. Classroom answers are acknowledged by the server before the student advances. If saving fails, the page asks the student to retry and does not mark the answer saved. The server timer continues after leaving a page. Resume from My classroom on the same or another device. One open attempt is allowed per student per class.
 

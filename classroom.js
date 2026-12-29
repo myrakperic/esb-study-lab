@@ -24,7 +24,7 @@ const Classroom = (() => {
     shell(role==='teacher'?'Teacher login':'Student login',`
       <p>${role==='teacher'?'Use your approved teacher account to see only your classes.':'Sign in with your school email. Your teacher sees results for the class you join.'}</p>
       ${!configured?'<div class="cloud-message error">Classroom accounts are not activated yet. The shared database must be connected by the site owner. Independent practice and short quizzes are available now.</div>':''}
-      <form id="login-form" class="account-form"><label>Email<input type="email" name="email" autocomplete="username" required maxlength="254"></label><label>Password<input type="password" name="password" autocomplete="current-password" required minlength="12" maxlength="128"></label><button class="button primary" ${!configured?'disabled':''}>Sign in</button></form>
+      <form id="login-form" class="account-form"><label>Email<input type="email" name="email" autocomplete="username" required maxlength="254"></label><label>Password<input type="password" name="password" autocomplete="current-password" required minlength="6" maxlength="128"></label><button class="button primary" ${!configured?'disabled':''}>Sign in</button></form>
       <div class="form-actions"><button class="text-button" id="forgot-password" ${!configured?'disabled':''}>Forgot password?</button>${role==='student'?`<button class="text-button" id="create-account" ${!configured?'disabled':''}>Create student account</button>`:''}<button class="text-button" id="independent-practice">Independent practice</button></div>`);
     document.querySelector('#independent-practice').onclick=()=>go('home');
     document.querySelector('#create-account')?.addEventListener('click',signup);
@@ -35,7 +35,7 @@ const Classroom = (() => {
     }catch(err){notice(err.message,true);}finally{b.disabled=false;}};
   }
   function signup(){
-    shell('Create student account',`<p>Use your school email and a unique password. Confirm the email before signing in. Class membership needs teacher approval.</p><form id="signup-form" class="account-form"><label>School email<input name="email" type="email" required autocomplete="username"></label><label>Password (at least 12 characters)<input name="password" type="password" minlength="12" maxlength="128" required autocomplete="new-password"></label><button class="button primary">Create account</button></form><button id="back-login" class="text-button">Back to sign in</button>`);
+    shell('Create student account',`<p>Use your school email and a password of at least six characters. Numbers-only passwords are accepted; symbols and capital letters are not required. Confirm the email before signing in. Class membership needs teacher approval.</p><form id="signup-form" class="account-form"><label>School email<input name="email" type="email" required autocomplete="username"></label><label>Password (at least 6 characters)<input name="password" type="password" minlength="6" maxlength="128" required autocomplete="new-password"></label><button class="button primary">Create account</button></form><button id="back-login" class="text-button">Back to sign in</button>`);
     document.querySelector('#back-login').onclick=()=>login();
     document.querySelector('#signup-form').onsubmit=async e=>{e.preventDefault();const b=e.currentTarget.querySelector('button');b.disabled=true;try{const f=new FormData(e.currentTarget);const {error}=await db.auth.signUp({email:f.get('email').trim(),password:f.get('password'),options:{emailRedirectTo:location.origin+location.pathname}});if(error)throw error;notice('Check your school email for the confirmation link, then sign in.');e.target.reset();}catch(err){notice(err.message,true);}finally{b.disabled=false;}};
   }
@@ -44,7 +44,7 @@ const Classroom = (() => {
     const {error}=await db.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});notice(error?error.message:'If the address has an account, a password reset email is on its way.',Boolean(error));
   }
   function resetPassword(){
-    shell('Choose a new password',`<form id="reset-form" class="account-form"><label>New password<input name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required></label><button class="button primary">Update password</button></form>`);
+    shell('Choose a new password',`<form id="reset-form" class="account-form"><label>New password<input name="password" type="password" minlength="6" maxlength="128" autocomplete="new-password" required></label><button class="button primary">Update password</button></form>`);
     document.querySelector('#reset-form').onsubmit=async e=>{e.preventDefault();const {error}=await db.auth.updateUser({password:new FormData(e.target).get('password')});if(error)return notice(error.message,true);await db.auth.signOut({scope:'local'});user=profile=null;accountBar();login();notice('Password updated. Sign in with your new password.');};
   }
   async function loadAccount(){
